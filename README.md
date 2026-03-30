@@ -18,3 +18,9 @@ This project is published with GitHub Pages.
 Send the GitHub Pages URL to friends and open it in a modern browser (Chrome, Edge, Safari, Firefox).
 
 For best microphone reliability, use `https` (GitHub Pages is already `https`).
+
+## One-click open for friends
+
+- Direct link (recommended): `https://koi5333koi1212121212121.github.io/nightingale-song-interaction/`
+- Downloadable opener file: `Open-Nightingale.html` (double-click to open the live site)
+- Downloadable experience file: `index.html` (can be opened directly by double-click)
